@@ -1,15 +1,13 @@
 # lunod
 
-Need tls sort for HTTP exchanges without pulling in a framework? lunod does that one job in plain Python.
+With a default limit of 4324 findings, lunod is a single-purpose Python program with no dependencies: point it at a path, read the short report, and use the exit status in scripts.
 
-lunod: compact http utility for tls sort (python)
 
 
 ## Documentation
 
 - [Usage guide](./USAGE.md): commands, flags and exit codes
 - [Design notes](./DESIGN.md): scope and the decisions behind the output format
-- [FAQ](./FAQ.md): common questions about tls sort
 - [Changelog](./CHANGELOG.md): what changed in each release
 - [Examples](./EXAMPLES.md): sample inputs and the reports they produce
 - [Releases](https://github.com/fehoz/lunod/releases) and [wiki](https://github.com/fehoz/lunod/wiki)
@@ -21,6 +19,15 @@ pip install git+https://github.com/fehoz/lunod
 ```
 
 No runtime dependencies. Tested with Python 3.10+.
+
+
+## Overview
+
+Need tls sort for HTTP exchanges without pulling in a framework? lunod does that one job in plain Python.
+
+lunod: compact http utility for tls sort (python)
+
+- [FAQ](./FAQ.md): common questions about tls sort
 
 ## Usage
 
